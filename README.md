@@ -23,6 +23,7 @@ diversibitPixels.show();
 ## Notes
 
 - Designed to work with Bluetooth enabled (does not disable BLE).
+- This extension now depends on the official MakeCode `bluetooth` package, so Bluetooth APIs are available.
 - Uses WS2812B GRB ordering.
 
 ## License

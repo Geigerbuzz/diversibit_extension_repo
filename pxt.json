@@ -5,7 +5,8 @@
   "license": "MIT",
   "public": true,
   "dependencies": {
-    "core": "*"
+    "core": "*",
+    "bluetooth": "*"
   },
   "files": [
     "diversibit_pixels.ts",
