@@ -1,0 +1,19 @@
+{
+  "name": "diversibit-pixels",
+  "description": "Diversi:bit WS2812B pixel driver (Bluetooth-safe)",
+  "version": "0.0.1",
+  "license": "MIT",
+  "public": true,
+  "dependencies": {
+    "core": "*"
+  },
+  "files": [
+    "diversibit_pixels.ts",
+    "ws2812b.ts",
+    "sendBuffer.asm",
+    "setBufferMode.asm"
+  ],
+  "testFiles": [
+    "test.ts"
+  ]
+}
